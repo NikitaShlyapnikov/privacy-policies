@@ -1,0 +1,13 @@
+lang: ru
+baseurl: /privacy-policies
+collections:
+  policies:
+    output: true
+    permalink: /:path/
+defaults:
+  - scope:
+      path: ""
+      type: policies
+    values:
+      layout: policy
+exclude: [README.md]

@@ -1,0 +1,10 @@
+---
+layout: base
+---
+<a href="{{ '/' | relative_url }}">← Все приложения</a>
+<article>
+<h1>{{ page.title | escape }}</h1>
+<h2>Политика конфиденциальности</h2>
+{% if page.updated %}<p>Обновлено {{ page.updated | escape }}</p>{% endif %}
+{{ content }}
+</article>
